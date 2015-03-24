@@ -1,2 +1,2 @@
-- showChatbox: true|false
+`showChatbox: true|false`
 show text input box
